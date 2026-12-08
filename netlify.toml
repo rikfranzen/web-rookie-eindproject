@@ -1,0 +1,12 @@
+[build]
+  publish = "pub"
+
+[[redirects]]
+  from = "/pub"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/pub/*"
+  to = "/:splat"
+  status = 301
