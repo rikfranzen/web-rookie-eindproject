@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Cort C5 Deluxe Black",
+        "price": 379,
+        "image": "img/bas-zwart.png"
+    },
+    {
+        "name": "Music Man Retro 70s StingRay White MC",
+        "price": 3444,
+        "image": "img/bas-wit.png"
+    },
+    {
+        "name": "Boss Katana 50 Gen 3",
+        "price": 299,
+        "image": "img/versterker.png"
+    },
+    {
+        "name": "Accessory Bass Guitar",
+        "price": 45,
+        "image": "img/accessoires.png"
+    },
+    {
+        "name": "ESP LTD B206 Natural Satin",
+        "price": 709,
+        "image": "img/bas-hout.png"
+    }
+]

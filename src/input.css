@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Bebas+Neue&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-bbh-bartle: "BBH Bartle", sans-serif;
+    --font-bebas-neue: "Bebas Neue", sans-serif;
+    --font-instrument-sans: "Instrument Sans", sans-serif;
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - De Webshop</title>
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-white font-instrument-sans text-black">
+    <header class="mx-4 flex items-center justify-between gap-2 py-2">
+        <a href="index.html"
+            class="flex shrink-0 items-center gap-2 whitespace-nowrap font-bebas-neue text-base text-black no-underline sm:text-lg"
+            aria-label="Webshop home">
+            <span>WEBSHOP</span>
+            <span class="hidden text-gray-400 lg:inline">- WEB ROOKIE EINDPROJECT</span>
+        </a>
+
+        <form action="products.html"
+            class="mx-auto flex h-10 min-w-0 max-w-64 flex-1 items-center rounded-full bg-white shadow-md sm:max-w-xs"
+            role="search">
+            <input type="search" name="q" placeholder="Search..." aria-label="Search products"
+                class="h-full min-w-0 flex-1 rounded-full bg-transparent px-2 font-instrument-sans text-sm outline-none placeholder:text-gray-400 sm:px-4">
+            <button type="submit" aria-label="Search"
+                class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-black sm:h-10 sm:w-10">
+                <img src="img/Search.png" alt="" class="h-4 w-4 sm:h-5 sm:w-5">
+            </button>
+        </form>
+    </header>
+
+    <main class="mx-4 mt-8 pb-12 sm:mx-8">
+        <h1 class="text-center font-bbh-bartle text-4xl font-normal sm:text-6xl">Your Cart</h1>
+        <div class="mt-8 grid gap-8 lg:grid-cols-3">
+            <div class="space-y-4 lg:col-span-2">
+                <section class="space-y-4" aria-label="Items in your cart" id="cart-items"></section>
+                <button id="clear-cart" type="button"
+                    class="rounded-full border border-gray-300 px-4 py-2 font-bebas-neue hover:bg-gray-100">
+                    Empty cart
+                </button>
+            </div>
+
+            <aside class="h-fit rounded-lg bg-gray-100 p-5">
+                <h2 class="font-bebas-neue text-2xl">Order summary</h2>
+                <div class="mt-4 space-y-3 text-sm">
+                    <p class="flex justify-between"><span>Subtotal</span><span id="subtotal">€ 0,00</span></p>
+                    <p class="flex justify-between"><span>Discount</span><span id="discount-amount">€ 0,00</span></p>
+                    <p class="flex justify-between border-t border-gray-300 pt-3 font-bold">
+                        <span>Total</span><span id="total">€ 0,00</span>
+                    </p>
+                </div>
+
+                <form id="discount-form" class="mt-5">
+                    <label for="discount-code" class="block text-sm">Discount code</label>
+                    <div class="mt-2 flex gap-2">
+                        <input id="discount-code" type="text" placeholder="Enter code"
+                            class="min-w-0 flex-1 rounded border border-gray-300 bg-white px-3 py-2">
+                        <button type="submit"
+                            class="cursor-pointer rounded-full bg-black px-4 py-2 font-bebas-neue text-white hover:bg-gray-800">
+                            Apply
+                        </button>
+                    </div>
+                </form>
+
+                <form id="checkout-form" class="mt-6 space-y-4">
+                    <button type="submit"
+                        class="w-full cursor-pointer rounded-full bg-black px-4 py-3 font-bebas-neue text-white hover:bg-gray-800">
+                        Place order
+                    </button>
+                    <p class="text-xs text-gray-600">Demo checkout only. No payment is taken.</p>
+                </form>
+                <p id="cart-message" class="mt-4 text-sm" role="status" aria-live="polite"></p>
+            </aside>
+        </div>
+    </main>
+    <script src="cart.js"></script>
+</body>
+
+</html>

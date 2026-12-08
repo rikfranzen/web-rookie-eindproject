@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - De Webshop</title>
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-white font-instrument-sans text-black">
+    <header class="mx-4 flex flex-wrap items-center justify-between gap-3 py-3 sm:mx-8">
+        <a href="index.html" class="font-bebas-neue text-lg text-black no-underline">WEBSHOP</a>
+        <nav class="flex items-center gap-4 font-bebas-neue">
+            <a href="products.html" class="text-black">Products</a>
+            <a href="cart.html" class="text-black">Cart (0)</a>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 pb-12 sm:px-8">
+        <h1 class="mt-8 text-center font-bbh-bartle text-4xl sm:text-6xl">Admin</h1>
+        <section class="mt-10" aria-labelledby="products-heading">
+            <h2 id="products-heading" class="font-bebas-neue text-3xl">Manage products</h2>
+            <form id="product-form" class="mt-4 grid gap-4 rounded-lg bg-gray-100 p-5 sm:grid-cols-2">
+                <label class="block text-sm">
+                    Product name
+                    <input id="product-name" required
+                        class="mt-1 w-full rounded border border-gray-300 bg-white px-3 py-2">
+                </label>
+                <label class="block text-sm">
+                    Price (€)
+                    <input id="product-price" type="number" min="0" step="0.01" required
+                        class="mt-1 w-full rounded border border-gray-300 bg-white px-3 py-2">
+                </label>
+                <label class="block text-sm sm:col-span-2">
+                    Image path or URL
+                    <input id="product-image" placeholder="img/product.png" required
+                        class="mt-1 w-full rounded border border-gray-300 bg-white px-3 py-2">
+                </label>
+                <div class="flex gap-3 sm:col-span-2">
+                    <button type="submit"
+                        class="cursor-pointer rounded-full bg-black px-5 py-2 font-bebas-neue text-white hover:bg-gray-800">
+                        Add product
+                    </button>
+                    <button id="reset-products" type="button" class="">
+                        Reset products
+                    </button>
+                </div>
+            </form>
+
+            <div id="admin-products" class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+        </section>
+
+        <section class="mt-12" aria-labelledby="orders-heading">
+            <h2 id="orders-heading" class="font-bebas-neue text-3xl">Manage orders</h2>
+            <div id="admin-orders" class="mt-4 space-y-4"></div>
+        </section>
+    </main>
+    <script src="admin.js"></script>
+</body>
+
+</html>

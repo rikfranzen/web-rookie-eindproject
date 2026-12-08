@@ -1,0 +1,25 @@
+{
+  "name": "web-rookie-eindproject",
+  "version": "1.0.0",
+  "description": "school opdracht 'Web Rookie Eindproject'",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rikfranzen/web-rookie-eindproject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rikfranzen/web-rookie-eindproject/issues"
+  },
+  "homepage": "https://github.com/rikfranzen/web-rookie-eindproject#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
