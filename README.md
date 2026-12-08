@@ -8,7 +8,7 @@ De webshop heeft ook een adminpagina. Daar kan ik producten toevoegen, wijzigen,
 
 ## De webshop online bekijken
 
-**URL:** []
+**URL:** [https://eindprojectwebrookie.netlify.app/]
 
 ## Functionaliteiten
 
