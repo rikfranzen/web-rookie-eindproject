@@ -13,7 +13,7 @@ De webshop heeft ook een adminpagina. Daar kan ik producten toevoegen, wijzigen,
 ## Functionaliteiten
 
 - Producten bekijken en zoeken.
-- Producten toevoegen aan de winkelwagen.
+- Producten toevoegen aan de winkelwagen.git 
 - Aantallen in de winkelwagen aanpassen en producten verwijderen.
 - De winkelwagen leegmaken.
 - De kortingscode `joost10` gebruiken voor 10% korting.
