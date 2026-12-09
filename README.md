@@ -53,7 +53,6 @@ Ik heb bij het designen voor een moderne, minimalistische stijl gekozen die de m
 
    Laat deze terminal openstaan terwijl je de website gebruikt.
 
-4. Open de webshop in je browser via:
+4. Stel `pub/` in als hoofdmap van je lokale webserver en open de URL die de server toont. Gebruik je Live Server, open dan `pub/` als map in Visual Studio Code en start Live Server vanuit `index.html`.
 
-- Open pub/index.html met Live Server en bezoek de URL die Live Server toont.
-- Laat ondertussen `npm run dev` in een aparte terminal draaien voor Tailwind.
+Netlify voert `npm run build` uit om Tailwind te compileren naar `pub/output.css` en publiceert daarna `pub/`.
